@@ -6,293 +6,659 @@
 <title>خطوة روما — Khatwa Roma | تسوق شخصي فاخر من روما</title>
 <meta name="description" content="تسوق شخصي فاخر من روما إلى الإمارات والسعودية: ماركات أصلية بفاتورة البوتيك، بدون جلد خنزير، بسعر نهائي شامل الشحن والجمارك.">
 <style>
-  :root{
-    --ivory:#F7F3EA; --ink:#16231D; --bronze:#7E5F2A; --bronze-soft:#A98B54;
-    --paper:#FFFDF8; --line:#E4DCC8; --muted:#5C665F;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  body{background:var(--ivory); color:var(--ink); font-family:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif; line-height:1.9;}
-  h1,h2,h3,.serif{font-family:Georgia,"Noto Naskh Arabic","Times New Roman",serif; font-weight:700;}
-  .wrap{max-width:1080px; margin:0 auto; padding:0 20px;}
-  a{color:inherit; text-decoration:none;}
-  /* Header */
-  header{position:sticky; top:0; z-index:10; background:rgba(247,243,234,.94); border-bottom:1px solid var(--line); backdrop-filter:blur(6px);}
-  .nav{display:flex; align-items:center; justify-content:space-between; padding:12px 0;}
-  .brand{display:flex; align-items:center; gap:12px;}
-  .brand img{width:46px; height:46px; border-radius:50%; border:1px solid var(--bronze-soft); object-fit:cover;}
-  .brand .name{font-family:Georgia,serif; letter-spacing:.14em; font-size:17px; font-weight:700;}
-  .brand .name small{display:block; letter-spacing:0; font-family:"Noto Naskh Arabic",serif; font-size:14px; color:var(--bronze); font-weight:700;}
-  .btn{display:inline-block; background:var(--ink); color:var(--ivory); padding:11px 26px; border-radius:999px; font-weight:700; font-size:15px; border:1px solid var(--ink); transition:.2s;}
-  .btn:hover{background:var(--bronze); border-color:var(--bronze);}
-  .btn.ghost{background:transparent; color:var(--ink);}
-  .btn.ghost:hover{background:var(--ink); color:var(--ivory);}
-  /* Hero */
-  .hero{padding:64px 0 48px; text-align:center;}
-  .kicker{color:var(--bronze); letter-spacing:.22em; font-size:13px; font-weight:700; text-transform:uppercase; font-family:Georgia,serif;}
-  .hero h1{font-size:clamp(32px,6vw,56px); line-height:1.5; margin:14px 0 10px;}
-  .hero p.lead{max-width:640px; margin:0 auto 26px; color:var(--muted); font-size:18px;}
-  .hero .cta-row{display:flex; gap:12px; justify-content:center; flex-wrap:wrap;}
-  .hero-img{margin:38px auto 0; max-width:860px; border:1px solid var(--line); border-radius:18px; overflow:hidden; box-shadow:0 18px 44px rgba(22,35,29,.12);}
-  .hero-img img{width:100%; display:block;}
-  .trust-row{display:flex; flex-wrap:wrap; gap:10px 26px; justify-content:center; margin-top:26px; color:var(--ink); font-weight:700; font-size:15px;}
-  .trust-row span::before{content:"✦ "; color:var(--bronze);}
-  /* Sections */
-  section{padding:56px 0;}
-  .sec-head{text-align:center; margin-bottom:34px;}
-  .sec-head h2{font-size:clamp(26px,4vw,38px);}
-  .sec-head p{color:var(--muted); max-width:560px; margin:8px auto 0;}
-  .rule{width:64px; height:2px; background:var(--bronze); margin:16px auto 0;}
-  /* Steps */
-  .steps{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px;}
-  .step{background:var(--paper); border:1px solid var(--line); border-radius:16px; padding:26px 22px; text-align:center;}
-  .step .num{font-family:Georgia,serif; font-size:30px; color:var(--bronze); font-weight:700;}
-  .step h3{font-size:19px; margin:8px 0 6px;}
-  .step p{color:var(--muted); font-size:15px;}
-  /* Guarantee */
-  .guarantee{background:var(--ink); color:var(--ivory); border-radius:22px; padding:44px 30px;}
-  .guarantee h2{color:var(--ivory); text-align:center; font-size:clamp(24px,4vw,34px);}
-  .guarantee .rule{background:var(--bronze-soft);}
-  .g-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:22px; margin-top:30px;}
-  .g-item h3{color:#E9D9B8; font-size:18px; margin-bottom:6px;}
-  .g-item p{color:#CFC9B8; font-size:15px;}
-  /* Products */
-  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px;}
-  .card{background:var(--paper); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column;}
-  .card .ph{aspect-ratio:4/5; overflow:hidden; background:#fff;}
-  .card .ph img{width:100%; height:100%; object-fit:cover; display:block;}
-  .card .body{padding:20px 20px 22px; display:flex; flex-direction:column; gap:8px; flex:1;}
-  .card .tag{color:var(--bronze); font-size:13px; font-weight:700; letter-spacing:.06em;}
-  .card h3{font-size:20px; line-height:1.6;}
-  .card p{color:var(--muted); font-size:14.5px; flex:1;}
-  .prices{border-top:1px dashed var(--line); padding-top:12px; font-size:15px;}
-  .prices .row{display:flex; justify-content:space-between; padding:3px 0;}
-  .prices b{font-family:Georgia,serif;}
-  .prices .incl{color:var(--muted); font-size:13px; margin-top:4px;}
-  .card .btn{margin-top:12px; text-align:center;}
-  /* FAQ */
-  .faq{max-width:760px; margin:0 auto;}
-  details{background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:16px 20px; margin-bottom:12px;}
-  summary{font-weight:700; cursor:pointer; font-size:17px;}
-  details p{color:var(--muted); margin-top:8px; font-size:15.5px;}
-  /* Final CTA */
-  .final{text-align:center; padding:20px 0 70px;}
-  .final h2{font-size:clamp(26px,4.5vw,40px); margin-bottom:12px;}
-  .final p{color:var(--muted); max-width:540px; margin:0 auto 24px;}
-  footer{border-top:1px solid var(--line); padding:26px 0 40px; text-align:center; color:var(--muted); font-size:14px;}
-  footer .serif{letter-spacing:.14em; color:var(--ink);}
-  .note{background:#F1EAD8; border:1px solid var(--line); border-radius:14px; padding:16px 20px; max-width:760px; margin:26px auto 0; font-size:14.5px; color:var(--ink); text-align:center;}
-  @media (max-width:560px){ .hero{padding-top:44px;} .btn{padding:11px 20px;} }
+:root{
+  --night:#0B100E; --deep:#16231D; --deep2:#1D2E26;
+  --ivory:#F5EFE2; --cream:#EFE6D2; --paper:#FBF7EC;
+  --gold:#C9A227; --gold-soft:#E4C766; --gold-pale:#E9D9B8;
+  --bronze:#7E5F2A; --ink:#15181B;
+  --muted-d:#A9AF9D; --muted-l:#5F5B4E;
+  --line-d:rgba(233,217,184,.16); --line-l:rgba(21,24,27,.12);
+  --ease:cubic-bezier(.16,1,.3,1);
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans Arabic","Helvetica Neue",Tahoma,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--night);color:var(--ivory);font-family:var(--sans);line-height:1.8;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+::selection{background:var(--gold);color:var(--night)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1220px;margin:0 auto;padding:0 26px;position:relative}
+
+/* ============ NAV ============ */
+nav{position:fixed;inset:0 0 auto 0;z-index:100;transition:background .5s var(--ease),box-shadow .5s var(--ease)}
+nav .bar{max-width:1220px;margin:0 auto;padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:16px;transition:padding .5s var(--ease)}
+nav.scrolled{background:rgba(11,16,14,.78);backdrop-filter:saturate(160%) blur(18px);-webkit-backdrop-filter:saturate(160%) blur(18px);box-shadow:0 1px 0 var(--line-d)}
+nav.scrolled .bar{padding-top:13px;padding-bottom:13px}
+.wordmark{display:flex;align-items:center;gap:12px}
+.wordmark img{width:36px;height:36px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px rgba(201,162,39,.55)}
+.wordmark .wm{font-family:var(--serif);font-weight:700;letter-spacing:.26em;font-size:15px;direction:ltr;color:var(--ivory)}
+.wordmark .wm em{font-style:normal;color:var(--gold-soft)}
+.nav-links{display:flex;gap:32px;font-size:14.5px;font-weight:600;color:rgba(245,239,226,.78)}
+.nav-links a{position:relative;padding:4px 0;transition:color .3s}
+.nav-links a::after{content:"";position:absolute;bottom:0;inset-inline-start:0;width:100%;height:1.5px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.nav-links a:hover{color:var(--ivory)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--night);padding:11px 26px;border-radius:999px;font-weight:800;font-size:14.5px;transition:transform .35s var(--ease),background .35s,box-shadow .35s;box-shadow:0 8px 26px rgba(201,162,39,.28)}
+.pill:hover{background:var(--gold-soft);transform:translateY(-2px);box-shadow:0 14px 34px rgba(201,162,39,.38)}
+.pill:active{transform:scale(.98)}
+@media(max-width:760px){
+  .nav-links{display:none}
+  .wordmark .wm{font-size:12.5px;letter-spacing:.18em}
+  .reveal-left,.reveal-right{transform:translateY(46px) scale(.99)}
+  .reveal-left.in,.reveal-right.in{transform:translateY(0) scale(1)}
+}
+
+/* ============ REVEAL SYSTEM ============ */
+.reveal{opacity:0;transform:translateY(54px) scale(.99);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease);will-change:opacity,transform}
+.reveal.in{opacity:1;transform:translateY(0) scale(1)}
+.reveal-left{transform:translateX(64px) scale(.99)}
+.reveal-right{transform:translateX(-64px) scale(.99)}
+.reveal-left.in,.reveal-right.in{transform:translateX(0) scale(1)}
+.clip-reveal{clip-path:inset(0 0 100% 0);transition:clip-path 1.3s var(--ease)}
+.media.in .clip-reveal{clip-path:inset(0 0 0 0)}
+[data-stagger]>*{opacity:0;transform:translateY(42px);transition:opacity .95s var(--ease),transform .95s var(--ease);will-change:opacity,transform}
+[data-stagger].in>*{opacity:1;transform:translateY(0)}
+[data-stagger].in>*:nth-child(1){transition-delay:.05s}
+[data-stagger].in>*:nth-child(2){transition-delay:.16s}
+[data-stagger].in>*:nth-child(3){transition-delay:.27s}
+[data-stagger].in>*:nth-child(4){transition-delay:.38s}
+[data-stagger].in>*:nth-child(5){transition-delay:.49s}
+[data-stagger].in>*:nth-child(6){transition-delay:.60s}
+.parallax{overflow:hidden}
+.parallax img{transform:scale(1.16);will-change:transform}
+
+/* ============ HERO ============ */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:var(--night)}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 18%;transform:scale(1.12);animation:kenburns 16s var(--ease) infinite alternate;filter:saturate(.92) contrast(1.05)}
+@keyframes kenburns{from{transform:scale(1.12) translateY(0)}to{transform:scale(1.2) translateY(-2.5%)}}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,14,.42) 0%,rgba(11,16,14,.08) 34%,rgba(11,16,14,.55) 68%,rgba(11,16,14,.96) 100%),linear-gradient(270deg,rgba(11,16,14,.72) 0%,rgba(11,16,14,0) 55%)}
+.hero-ghost{position:absolute;top:11%;inset-inline-start:-1%;font-size:clamp(120px,26vw,340px);font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(245,239,226,.14);pointer-events:none;user-select:none}
+.hero-side{position:absolute;top:50%;inset-inline-end:22px;transform:translateY(-50%);writing-mode:vertical-rl;font-family:var(--serif);letter-spacing:.5em;font-size:11.5px;font-weight:700;color:rgba(228,199,102,.85);direction:ltr;text-transform:uppercase}
+.hero-inner{position:relative;z-index:2;width:100%;max-width:1220px;margin:0 auto;padding:150px 26px 54px}
+.hero .kicker{font-family:var(--serif);letter-spacing:.36em;font-size:12.5px;font-weight:700;color:var(--gold-soft);text-transform:uppercase;direction:ltr;text-align:right;display:flex;align-items:center;gap:14px}
+.hero .kicker::after{content:"";height:1px;width:64px;background:var(--gold)}
+.hero h1{font-size:clamp(50px,9.5vw,112px);font-weight:900;line-height:1.22;letter-spacing:-.01em;margin:20px 0 16px;max-width:960px;text-shadow:0 6px 40px rgba(0,0,0,.45)}
+.hero h1 .gold{color:var(--gold-soft)}
+.hero .lead{font-size:clamp(16.5px,2.3vw,21px);color:rgba(245,239,226,.86);max-width:620px;margin-bottom:32px;line-height:1.95}
+.hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:16px 36px;border-radius:999px;font-weight:800;font-size:16.5px;transition:transform .35s var(--ease),background .35s,box-shadow .35s,color .35s}
+.btn.solid{background:var(--gold);color:var(--night);box-shadow:0 12px 34px rgba(201,162,39,.32)}
+.btn.solid:hover{background:var(--gold-soft);transform:translateY(-3px);box-shadow:0 20px 44px rgba(201,162,39,.42)}
+.btn.ghost{background:rgba(11,16,14,.25);color:var(--ivory);box-shadow:inset 0 0 0 1.5px rgba(245,239,226,.55);backdrop-filter:blur(6px)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--gold-soft);color:var(--gold-soft);transform:translateY(-3px)}
+.btn:active{transform:scale(.98)}
+.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:38px;padding-top:22px;border-top:1px solid rgba(233,217,184,.25);font-size:14px;color:rgba(245,239,226,.78)}
+.hero-meta b{color:var(--gold-soft);font-family:var(--serif);direction:ltr;font-size:16px}
+.scroll-cue{position:absolute;bottom:26px;inset-inline-end:30px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px;color:rgba(245,239,226,.75);font-size:11px;letter-spacing:.3em}
+.scroll-cue .line{width:1.5px;height:52px;background:linear-gradient(180deg,var(--gold),transparent);animation:cue 2.2s var(--ease) infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0);opacity:0}45%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+@keyframes riseIn{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:translateY(0)}}
+.hero .kicker{animation:riseIn 1s var(--ease) .15s both}
+.hero h1{animation:riseIn 1.15s var(--ease) .3s both}
+.hero .lead{animation:riseIn 1.15s var(--ease) .5s both}
+.hero .cta-row{animation:riseIn 1.15s var(--ease) .66s both}
+.hero-meta{animation:riseIn 1.15s var(--ease) .82s both}
+@media(max-width:760px){.hero-side{display:none}.hero-ghost{top:16%}.hero-inner{padding-bottom:44px}.scroll-cue{display:none}}
+
+/* ============ MARQUEE ============ */
+.marquee{background:var(--deep);border-block:1px solid var(--line-d);overflow:hidden;padding:18px 0;direction:ltr}
+.marquee-track{display:flex;width:max-content;animation:scrollx 30s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:.34em;color:var(--ivory);padding:0 26px;white-space:nowrap;text-transform:uppercase}
+.marquee-track span i{font-style:normal;color:var(--gold);padding-inline-start:52px}
+@keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ============ TRUST ============ */
+.trust{background:var(--night)}
+.trust .row{display:grid;grid-template-columns:repeat(4,1fr);padding:8px 0}
+.trust .t{display:flex;flex-direction:column;align-items:center;gap:9px;text-align:center;padding:30px 14px;border-inline-start:1px solid var(--line-d)}
+.trust .t:first-child{border-inline-start:none}
+.trust svg{width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.trust .t b{font-size:16px;color:var(--ivory)}
+.trust .t span{font-size:13.5px;color:var(--muted-d);line-height:1.7}
+@media(max-width:760px){.trust .row{grid-template-columns:repeat(2,1fr)}.trust .t{border-inline-start:none;border-top:1px solid var(--line-d);padding:22px 8px}}
+
+/* ============ SECTION HEADS ============ */
+section{padding:110px 0;position:relative}
+.sec-head{max-width:820px;margin-bottom:58px}
+.sec-head .kicker{font-family:var(--serif);letter-spacing:.32em;font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;direction:ltr;text-align:right;display:flex;align-items:center;gap:14px}
+.sec-head .kicker::after{content:"";height:1px;width:56px;background:var(--gold);opacity:.7}
+.sec-head h2{font-size:clamp(38px,6vw,68px);font-weight:900;line-height:1.3;margin:16px 0 12px;letter-spacing:-.01em}
+.sec-head p{color:var(--muted-d);font-size:clamp(16px,2vw,19px);max-width:600px}
+.sec-head .rule{width:72px;height:2.5px;background:var(--gold);margin-top:24px;transform:scaleX(0);transform-origin:right;transition:transform 1s var(--ease) .25s}
+.reveal.in .rule{transform:scaleX(1)}
+
+/* ============ FEATURE STAGES ============ */
+.stage{padding:96px 0;overflow:hidden}
+.stage-dark{background:linear-gradient(160deg,var(--deep2) 0%,var(--deep) 55%,#101B15 100%)}
+.stage-bronze{background:linear-gradient(160deg,#2B2113 0%,#1E1709 60%,#150F05 100%)}
+.stage-light{background:linear-gradient(170deg,var(--paper) 0%,var(--cream) 100%);color:var(--ink)}
+.stage-light .sec-head p,.stage-light .story{color:var(--muted-l)}
+.stage-light .price-row{border-color:var(--line-l)}
+.stage-light .incl{color:var(--muted-l)}
+.stage-light .btn.solid{background:var(--deep);color:var(--ivory);box-shadow:0 12px 30px rgba(22,35,29,.25)}
+.stage-light .btn.solid:hover{background:var(--bronze)}
+.stage-light .specs li{color:var(--bronze);border-color:rgba(126,95,42,.4)}
+.stage-light .price-row .amount{color:var(--ink)}
+.stage-light .price-row .amount small{color:var(--muted-l)}
+.stage .grid2{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(30px,5.5vw,80px);align-items:center}
+.stage.flip .media{order:2}
+.stage .media{position:relative}
+.stage .media .frame{overflow:hidden;box-shadow:0 44px 100px rgba(0,0,0,.42)}
+.stage .media img{width:100%;height:min(74vh,640px);object-fit:cover;filter:saturate(.94) contrast(1.04);transition:filter .8s var(--ease)}
+.stage .media:hover img{filter:saturate(1.08) contrast(1.06)}
+.stage .num{position:absolute;top:-58px;inset-inline-start:-8px;font-family:var(--serif);font-size:clamp(90px,12vw,150px);font-weight:700;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(201,162,39,.55);direction:ltr;z-index:2;pointer-events:none}
+.stage-light .num{-webkit-text-stroke:1.5px rgba(126,95,42,.5)}
+.stage .brand-vert{position:absolute;top:50%;inset-inline-end:-34px;transform:translateY(-50%);writing-mode:vertical-rl;font-family:var(--serif);font-size:clamp(30px,4.4vw,52px);font-weight:700;letter-spacing:.42em;color:transparent;-webkit-text-stroke:1.2px rgba(245,239,226,.34);direction:ltr;text-transform:uppercase;z-index:2;pointer-events:none}
+.stage-light .brand-vert{-webkit-text-stroke:1.2px rgba(21,24,27,.3)}
+.stage .tag{font-family:var(--serif);letter-spacing:.28em;font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;direction:ltr;text-align:right}
+.stage-light .tag{color:var(--bronze)}
+.stage h3{font-size:clamp(30px,4.2vw,48px);font-weight:900;line-height:1.35;margin:14px 0 12px}
+.stage .story{color:var(--muted-d);font-size:17.5px;max-width:480px}
+.specs{list-style:none;margin:22px 0 6px;display:flex;flex-direction:column;gap:7px}
+.specs li{font-size:15px;font-weight:600;color:var(--gold-pale);display:flex;align-items:center;gap:12px}
+.specs li::before{content:"";width:22px;height:1.5px;background:var(--gold);flex:none}
+.price-block{margin-top:26px;max-width:480px}
+.price-block .incl{font-size:14px;color:var(--muted-d);margin-bottom:10px}
+.price-row{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line-d)}
+.price-row .where{font-weight:700;font-size:15.5px}
+.price-row .amount{font-family:var(--serif);font-size:26px;font-weight:700;direction:ltr;color:var(--gold-soft);white-space:nowrap}
+.price-row .amount small{font-size:15px;color:var(--muted-d);font-weight:400}
+.stage .btn{margin-top:26px}
+@media(max-width:900px){
+  .stage{padding:76px 0}
+  .stage .grid2{grid-template-columns:1fr}
+  .stage.flip .media{order:0}
+  .stage .media img{height:56vh}
+  .stage .num{top:-44px}
+  .stage .brand-vert{inset-inline-end:6px;font-size:26px}
+}
+
+/* ============ GRID PRODUCTS ============ */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.card{background:#101713;border:1px solid var(--line-d);overflow:hidden;display:flex;flex-direction:column;transition:transform .55s var(--ease),border-color .55s,box-shadow .55s var(--ease)}
+.card:hover{transform:translateY(-8px);border-color:rgba(201,162,39,.5);box-shadow:0 36px 80px rgba(0,0,0,.45)}
+.card .ph{overflow:hidden;position:relative}
+.card .ph img{width:100%;height:380px;object-fit:cover;filter:saturate(.94) contrast(1.04);transition:transform 1.2s var(--ease),filter .8s}
+.card:hover .ph img{transform:scale(1.07);filter:saturate(1.08)}
+.card .ph .cnum{position:absolute;bottom:12px;inset-inline-start:16px;font-family:var(--serif);font-size:44px;font-weight:700;color:transparent;-webkit-text-stroke:1.3px rgba(245,239,226,.75);direction:ltr;line-height:1}
+.card .body{padding:26px 28px 28px;display:flex;flex-direction:column;flex:1}
+.card .tag{font-family:var(--serif);letter-spacing:.26em;font-size:11.5px;font-weight:700;color:var(--gold);text-transform:uppercase;direction:ltr;text-align:right}
+.card h3{font-size:23px;font-weight:800;margin:9px 0 7px;line-height:1.45}
+.card .story{color:var(--muted-d);font-size:15.5px;flex:1}
+.card .price-block{max-width:none;margin-top:18px}
+.card .price-row .amount{font-size:21px}
+.card .btn{margin-top:18px;justify-content:center;padding:13px 26px;font-size:15.5px}
+.note{max-width:780px;margin:46px auto 0;text-align:center;border:1px solid rgba(201,162,39,.4);background:rgba(201,162,39,.07);padding:20px 26px;font-size:15.5px;color:var(--gold-pale)}
+@media(max-width:840px){.grid{grid-template-columns:1fr}.card .ph img{height:320px}}
+
+/* ============ STEPS ============ */
+.steps-sec{background:linear-gradient(170deg,var(--paper),var(--cream));color:var(--ink)}
+.steps-sec .sec-head p{color:var(--muted-l)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step{padding:26px 20px;border-top:2px solid var(--ink);position:relative;transition:transform .5s var(--ease)}
+.step:hover{transform:translateY(-6px)}
+.step .num{font-family:var(--serif);font-size:66px;font-weight:700;color:transparent;-webkit-text-stroke:1.6px var(--bronze);line-height:1.05;direction:ltr;text-align:right}
+.step h3{font-size:20px;font-weight:800;margin:14px 0 8px}
+.step p{color:var(--muted-l);font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* ============ AUTHENTICITY ============ */
+.dark{background:var(--night);position:relative;overflow:hidden}
+.dark::before{content:"";position:absolute;inset:auto -20% -55% -20%;height:72%;background:radial-gradient(ellipse at center,rgba(201,162,39,.16),transparent 65%);pointer-events:none}
+.dark .ghost{position:absolute;top:34px;inset-inline-end:-2%;font-family:var(--serif);font-size:clamp(90px,17vw,220px);font-weight:700;letter-spacing:.1em;color:transparent;-webkit-text-stroke:1px rgba(233,217,184,.1);direction:ltr;pointer-events:none;line-height:1}
+.g-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;position:relative}
+.g-item{border:1px solid var(--line-d);padding:34px 32px;background:rgba(255,255,255,.02);transition:transform .55s var(--ease),border-color .55s,background .55s}
+.g-item:hover{transform:translateY(-6px);border-color:rgba(201,162,39,.5);background:rgba(255,255,255,.04)}
+.g-item svg{width:34px;height:34px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.g-item h3{color:var(--gold-pale);font-size:20px;font-weight:800;margin-bottom:8px}
+.g-item p{color:var(--muted-d);font-size:15.5px}
+.promise{margin-top:40px;text-align:center;font-size:clamp(21px,3vw,30px);font-weight:900;color:var(--gold-soft);position:relative}
+.promise::before,.promise::after{content:"✦";color:var(--gold);font-size:.65em;margin:0 14px;vertical-align:middle}
+@media(max-width:760px){.g-grid{grid-template-columns:1fr}}
+
+/* ============ FAQ ============ */
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line-d)}
+details:first-child{border-top:1px solid var(--line-d)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:25px 4px;font-size:18.5px;font-weight:800;transition:color .3s}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--gold-soft)}
+summary .chev{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid rgba(201,162,39,.45);display:grid;place-items:center;transition:transform .5s var(--ease),background .4s}
+summary .chev svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+details[open ] .chev{transform:rotate(180deg);background:rgba(201,162,39,.14)}
+details .ans{overflow:hidden}
+details .ans p{color:var(--muted-d);font-size:16px;padding:0 4px 27px;max-width:720px}
+
+/* ============ FINAL / FOOTER ============ */
+.final{position:relative;text-align:center;padding:170px 26px;overflow:hidden}
+.final-bg{position:absolute;inset:0}
+.final-bg img{width:100%;height:100%;object-fit:cover;object-position:center 22%;filter:saturate(.9) contrast(1.05)}
+.final-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,14,.88),rgba(11,16,14,.62) 45%,rgba(11,16,14,.92))}
+.final .inner{position:relative;z-index:2}
+.final h2{font-size:clamp(40px,7vw,76px);font-weight:900;line-height:1.3;max-width:820px;margin:0 auto 16px}
+.final h2 .gold{color:var(--gold-soft)}
+.final p{color:rgba(245,239,226,.85);font-size:19px;max-width:580px;margin:0 auto 38px}
+footer{background:#070B09;color:var(--muted-d);padding:64px 0 46px;text-align:center;border-top:1px solid var(--line-d)}
+footer .wm{font-family:var(--serif);letter-spacing:.32em;font-size:18px;font-weight:700;color:var(--ivory);direction:ltr}
+footer .wm em{font-style:normal;color:var(--gold-soft)}
+footer .tagline{margin:12px 0 22px;font-size:15px}
+footer .links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer .links a{border:1px solid rgba(201,162,39,.45);color:var(--gold-pale);padding:10px 24px;border-radius:999px;font-size:14px;font-weight:700;transition:background .35s,color .35s,transform .35s var(--ease)}
+footer .links a:hover{background:var(--gold);color:var(--night);transform:translateY(-2px)}
+footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
+
+/* ============ REDUCED MOTION ============ */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal,[data-stagger]>*{opacity:1!important;transform:none!important}
+  .clip-reveal{clip-path:none!important}
+  .parallax img,.hero-bg img{transform:none!important}
+  .marquee-track{animation:none!important}
+  .scroll-cue .line{animation:none}
+}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap nav">
-    <div class="brand">
+<nav id="nav">
+  <div class="bar">
+    <a class="wordmark" href="#top" aria-label="Khatwa Roma">
       <img src="assets/logo.jpg" alt="شعار خطوة روما">
-      <div class="name">KHATWA ROMA<small>خطوة روما — تسوق شخصي فاخر</small></div>
+      <span class="wm">KHATWA <em>ROMA</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="#pieces">القطع</a>
+      <a href="#how">كيف تطلب</a>
+      <a href="#authenticity">الأصالة</a>
+      <a href="#faq">الأسئلة</a>
     </div>
-    <a class="btn" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب عبر إنستجرام</a>
+    <a class="pill" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب الآن</a>
   </div>
-</header>
+</nav>
 
-<main>
-  <!-- Hero -->
-  <div class="wrap hero">
+<header class="hero" id="top">
+  <div class="hero-bg"><img src="assets/moncler-model.jpg" alt="موديل يرتدي جاكيت Moncler Cuvellier الأسود"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-ghost" aria-hidden="true">خطوة</div>
+  <div class="hero-side" aria-hidden="true">Roma — Dubai — Riyadh</div>
+  <div class="hero-inner">
     <div class="kicker">Personal Shopping · Rome to the Gulf</div>
-    <h1>من روما… إلى بابك في الخليج</h1>
+    <h1>من روما…<br>إلى <span class="gold">بابك في الخليج</span></h1>
     <p class="lead">نشتري لك من البوتيكات الإيطالية الأصلية المقاسات والألوان التي نفدت في الخليج، ونوصلها إليك بسعر نهائي واحد شامل الشحن والجمارك والضريبة — ولا شيء عند الاستلام.</p>
     <div class="cta-row">
-      <a class="btn" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اكتب «طلب» في الرسائل</a>
+      <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اكتب «طلب» في الرسائل</a>
       <a class="btn ghost" href="#pieces">تصفح القطع الحالية</a>
     </div>
-    <div class="trust-row">
-      <span>أصلي بفاتورة البوتيك</span>
-      <span>بدون جلد خنزير</span>
-      <span>دفع على مرحلتين بدون فوائد</span>
-      <span>شحن مؤمن مع التتبع</span>
+    <div class="hero-meta">
+      <span><b>100%</b> أصلي بفاتورة البوتيك</span>
+      <span><b>0</b> جلد خنزير — خامات مؤكدة</span>
+      <span><b>50/50</b> دفع بلا فوائد</span>
+      <span><b>3-5</b> أيام شحن مؤمن</span>
     </div>
-    <div class="hero-img"><img src="assets/hero.jpg" alt="جاكيت Moncler Cuvellier — قطعة حصرية أوروبية"></div>
   </div>
+  <div class="scroll-cue" aria-hidden="true"><span>مرر</span><span class="line"></span></div>
+</header>
 
-  <!-- How it works -->
-  <section class="wrap" id="how">
-    <div class="sec-head">
-      <h2>كيف تطلب؟</h2>
-      <p>أربع خطوات واضحة، بلا مفاجآت وبلا رسوم خفية.</p>
-      <div class="rule"></div>
-    </div>
-    <div class="steps">
-      <div class="step"><div class="num">١</div><h3>اكتب «طلب»</h3><p>أرسل لنا في رسائل إنستجرام: القطعة والمقاس والبلد.</p></div>
-      <div class="step"><div class="num">٢</div><h3>تأكيد كتابي</h3><p>نؤكد لك التوفر والسعر النهائي كتابياً قبل أي دفع. عند الموافقة: دفعة أولى 50٪ فقط.</p></div>
-      <div class="step"><div class="num">٣</div><h3>شراء وفحص</h3><p>نشتري القطعة ونرسل لك صورها الفعلية وفاتورة البوتيك وملصق الخامات لتوافق عليها.</p></div>
-      <div class="step"><div class="num">٤</div><h3>شحن حتى بابك</h3><p>شحن مؤمن مع التتبع، وباقي المبلغ عند الشحن. لا شيء يُدفع عند الاستلام.</p></div>
-    </div>
-  </section>
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Gucci<i>✦</i></span><span>Prada<i>✦</i></span><span>Moncler<i>✦</i></span><span>Bottega Veneta<i>✦</i></span><span>Herno<i>✦</i></span><span>Maison Margiela<i>✦</i></span>
+    <span>Gucci<i>✦</i></span><span>Prada<i>✦</i></span><span>Moncler<i>✦</i></span><span>Bottega Veneta<i>✦</i></span><span>Herno<i>✦</i></span><span>Maison Margiela<i>✦</i></span>
+  </div>
+</div>
 
-  <!-- Guarantee -->
-  <section class="wrap">
-    <div class="guarantee">
-      <h2>وعد الأصالة والحلال</h2>
-      <div class="rule"></div>
-      <div class="g-grid">
-        <div class="g-item"><h3>فاتورة البوتيك الأصلية</h3><p>كل قطعة تصلك مع فاتورة البوتيك باسم الدار التي اشترينا منها — دليلك الكامل على الأصالة.</p></div>
-        <div class="g-item"><h3>بدون جلد خنزير نهائياً</h3><p>نفحص خامة بطانة كل حذاء كتابياً قبل عرضه. أي قطعة غير مؤكدة الخامات لا تُعرض أصلاً، مهما كانت مشهورة.</p></div>
-        <div class="g-item"><h3>فحص قبل الشحن</h3><p>صور القطعة الفعلية وملصق المقاس والخامات تصلك قبل الشحن، وتوافق عليها بنفسك قبل أن تتحرك القطعة.</p></div>
-        <div class="g-item"><h3>دفع بلا فوائد</h3><p>على مرحلتين وبنفس السعر تماماً: 50٪ عند تأكيد الطلب، و50٪ عند الشحن. وشحن مؤمن بقيمة القطعة كاملة.</p></div>
+<div class="trust">
+  <div class="wrap">
+    <div class="row" data-stagger>
+      <div class="t">
+        <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z"/><path d="M9 8h6M9 12h6"/></svg>
+        <b>فاتورة البوتيك</b><span>كل قطعة بفاتورتها الأصلية باسم الدار</span>
+      </div>
+      <div class="t">
+        <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <b>بدون جلد خنزير</b><span>خامة البطانة مؤكدة كتابياً قبل العرض</span>
+      </div>
+      <div class="t">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c-.7-1-1.7-1.5-3-1.5-1.8 0-3 1-3 2.3 0 3.4 6 1.7 6 4.4 0 1.3-1.3 2.3-3 2.3-1.4 0-2.5-.6-3.2-1.7"/></svg>
+        <b>سعر نهائي شامل</b><span>القطعة والشحن والجمارك والضريبة</span>
+      </div>
+      <div class="t">
+        <svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>
+        <b>شحن مؤمن</b><span>مع التتبع حتى بابك، 3-5 أيام عمل</span>
       </div>
     </div>
-  </section>
+  </div>
+</div>
 
-  <!-- Products -->
-  <section class="wrap" id="pieces">
-    <div class="sec-head">
+<main>
+<!-- COLLECTION HEAD -->
+<section id="pieces" style="padding-bottom:26px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">The January List</div>
       <h2>قطع قائمة يناير</h2>
       <p>أسعار نهائية شاملة الشحن والجمارك والضريبة. تُؤكَّد كتابياً قبل أي دفع.</p>
       <div class="rule"></div>
     </div>
-    <div class="grid">
+  </div>
+</section>
 
-      <article class="card">
-        <div class="ph"><img src="assets/jordaan.jpg" alt="Gucci Jordaan لوفر جلد عجل"></div>
-        <div class="body">
-          <div class="tag">GUCCI · أحذية رجالي</div>
-          <h3>لوفر Gucci Jordaan — جلد عجل بالكامل</h3>
-          <p>خارجاً وبطانةً ونعلاً من جلد العجل. المقاسات النصفية و44-47 تنفد سريعاً في الخليج، ومخزون إيطاليا أعمق.</p>
-          <div class="prices">
-            <div class="row"><span>الإمارات</span><b>€999 ≈ 3,914 درهم</b></div>
-            <div class="row"><span>السعودية</span><b>€1,109 ≈ 4,438 ريال</b></div>
-            <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
-          </div>
-          <a class="btn" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+<!-- 01 JORDAAN -->
+<article class="stage stage-dark">
+  <div class="wrap">
+    <div class="grid2">
+      <div class="media">
+        <div class="num" aria-hidden="true">01</div>
+        <div class="frame parallax clip-reveal"><img src="assets/jordaan.jpg" alt="Gucci Jordaan لوفر جلد عجل" style="object-position:center 74%"></div>
+        <div class="brand-vert" aria-hidden="true">Gucci</div>
+      </div>
+      <div class="reveal reveal-left">
+        <div class="tag">Gucci · Men's Shoes</div>
+        <h3>لوفر Gucci Jordaan<br>جلد عجل بالكامل</h3>
+        <p class="story">خارجاً وبطانةً ونعلاً من جلد العجل. المقاسات النصفية و44-47 تنفد سريعاً في الخليج، ومخزون إيطاليا أعمق.</p>
+        <ul class="specs"><li>جلد عجل 100٪</li><li>بطانة مؤكدة كتابياً</li><li>مقاسات نصفية متوفرة</li></ul>
+        <div class="price-block">
+          <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
+          <div class="price-row"><span class="where">الإمارات</span><span class="amount">€999 <small>≈ 3,914 درهم</small></span></div>
+          <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,109 <small>≈ 4,438 ريال</small></span></div>
         </div>
-      </article>
+        <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+      </div>
+    </div>
+  </div>
+</article>
 
-      <article class="card">
-        <div class="ph"><img src="assets/prada-knit.jpg" alt="Prada كنزة صوف رجالي"></div>
-        <div class="body">
-          <div class="tag">PRADA · ملابس رجالي</div>
-          <h3>كنزة Prada الصوفية الرجالية</h3>
-          <p>قطعة الشتاء والسفر الأولى، من صوف فائق النعومة. نؤكد مقاسك بالسنتيمتر قبل الشراء حتى تصلك كما تريد تماماً.</p>
-          <div class="prices">
-            <div class="row"><span>الإمارات</span><b>€999 ≈ 3,914 درهم</b></div>
-            <div class="row"><span>السعودية</span><b>€1,089 ≈ 4,358 ريال</b></div>
-            <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
-          </div>
-          <a class="btn" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+<!-- 02 PRADA -->
+<article class="stage stage-light flip">
+  <div class="wrap">
+    <div class="grid2">
+      <div class="media">
+        <div class="num" aria-hidden="true">02</div>
+        <div class="frame parallax clip-reveal"><img src="assets/prada-model.jpg" alt="موديل يرتدي كنزة Prada الصوفية السوداء" style="object-position:center 22%"></div>
+        <div class="brand-vert" aria-hidden="true">Prada</div>
+      </div>
+      <div class="reveal reveal-right">
+        <div class="tag">Prada · Men's Knitwear</div>
+        <h3>كنزة Prada الصوفية<br>قطعة الشتاء الأولى</h3>
+        <p class="story">صوف فائق النعومة بقصّة نظيفة. نؤكد مقاسك بالسنتيمتر قبل الشراء حتى تصلك كما تريد تماماً.</p>
+        <ul class="specs"><li>صوف فائق النعومة</li><li>قياس بالسنتيمتر قبل الشراء</li><li>فحص بالصور قبل الشحن</li></ul>
+        <div class="price-block">
+          <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
+          <div class="price-row"><span class="where">الإمارات</span><span class="amount">€999 <small>≈ 3,914 درهم</small></span></div>
+          <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,089 <small>≈ 4,358 ريال</small></span></div>
         </div>
-      </article>
+        <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+      </div>
+    </div>
+  </div>
+</article>
 
-      <article class="card">
-        <div class="ph"><img src="assets/gucci-shirt.jpg" alt="Gucci قميص Web قطن رجالي"></div>
-        <div class="body">
-          <div class="tag">GUCCI · ملابس رجالي</div>
-          <h3>قميص Gucci Web القطني</h3>
-          <p>خفيف ومناسب لأجواء الخليج طوال السنة، بشريط Web الأيقوني على أطراف الياقة.</p>
-          <div class="prices">
-            <div class="row"><span>الإمارات</span><b>€772 ≈ 3,025 درهم</b></div>
-            <div class="row"><span>السعودية</span><b>€849 ≈ 3,398 ريال</b></div>
-            <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
-          </div>
-          <a class="btn" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+<!-- 03 GUCCI SHIRT -->
+<article class="stage stage-bronze">
+  <div class="wrap">
+    <div class="grid2">
+      <div class="media">
+        <div class="num" aria-hidden="true">03</div>
+        <div class="frame parallax clip-reveal"><img src="assets/gucci-shirt.jpg" alt="موديل يرتدي قميص Gucci Web القطني" style="object-position:center 14%"></div>
+        <div class="brand-vert" aria-hidden="true">Gucci</div>
+      </div>
+      <div class="reveal reveal-left">
+        <div class="tag">Gucci · Men's Shirts</div>
+        <h3>قميص Gucci Web القطني<br>لأجواء الخليج طوال السنة</h3>
+        <p class="story">خفيف ومناسب لأجواء الخليج، بشريط Web الأيقوني على أطراف الياقة. قطن — خامات مؤكدة قبل العرض.</p>
+        <ul class="specs"><li>قطن خفيف</li><li>شريط Web الأيقوني</li><li>مناسب لطوال السنة</li></ul>
+        <div class="price-block">
+          <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
+          <div class="price-row"><span class="where">الإمارات</span><span class="amount">€772 <small>≈ 3,025 درهم</small></span></div>
+          <div class="price-row"><span class="where">السعودية</span><span class="amount">€849 <small>≈ 3,398 ريال</small></span></div>
         </div>
-      </article>
+        <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- GRID -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Not in the Gulf</div>
+      <h2>قطع لا تجدها في الخليج</h2>
+      <p>تحققنا من غيابها في متاجر الإمارات والسعودية، ومتوفرة في إيطاليا الآن.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="grid" data-stagger>
 
       <article class="card">
-        <div class="ph"><img src="assets/moncler.jpg" alt="Moncler Cuvellier جاكيت أسود رجالي"></div>
+        <div class="ph parallax"><img src="assets/moncler-front.jpg" alt="Moncler Cuvellier جاكيت أسود رجالي"><span class="cnum" aria-hidden="true">04</span></div>
         <div class="body">
-          <div class="tag">MONCLER · غير متوفر في الخليج</div>
+          <div class="tag">Moncler · Exclusive</div>
           <h3>جاكيت Moncler Cuvellier الأسود</h3>
-          <p>إصدار حصري أوروبي غير مدرج في متاجر الخليج. بحثنا عنه في Ounass ومتجر Moncler الإمارات: غير موجود.</p>
-          <div class="prices">
-            <div class="row"><span>الإمارات</span><b>€1,235 ≈ 4,838 درهم</b></div>
-            <div class="row"><span>السعودية</span><b>€1,333 ≈ 5,334 ريال</b></div>
-            <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
+          <p class="story">إصدار حصري أوروبي غير مدرج في متاجر الخليج. بحثنا عنه في Ounass ومتجر Moncler الإمارات: غير موجود.</p>
+          <div class="price-block">
+            <div class="incl">سعر نهائي شامل الشحن والجمارك</div>
+            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€1,235 <small>≈ 4,838 درهم</small></span></div>
+            <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,333 <small>≈ 5,334 ريال</small></span></div>
           </div>
-          <a class="btn" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+          <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
         </div>
       </article>
 
       <article class="card">
-        <div class="ph"><img src="assets/margiela.jpg" alt="Maison Margiela Replica سنيكرز بني حريمي"></div>
+        <div class="ph parallax"><img src="assets/margiela.jpg" alt="Maison Margiela Replica سنيكرز بني حريمي"><span class="cnum" aria-hidden="true">05</span></div>
         <div class="body">
-          <div class="tag">MAISON MARGIELA · أحذية حريمي</div>
+          <div class="tag">Maison Margiela · Women</div>
           <h3>سنيكرز Replica البني — حريمي</h3>
-          <p>اللون البني بنعل العسل نافد في Ounass الإمارات والسعودية، ومتوفر في إيطاليا. بطانة جلد عجل وقطن مؤكدة كتابياً.</p>
-          <div class="prices">
-            <div class="row"><span>الإمارات</span><b>€973 ≈ 3,814 درهم</b></div>
-            <div class="row"><span>السعودية</span><b>€1,046 ≈ 4,188 ريال</b></div>
-            <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
+          <p class="story">اللون البني بنعل العسل نافد في Ounass الإمارات والسعودية، ومتوفر في إيطاليا. بطانة جلد عجل وقطن مؤكدة كتابياً.</p>
+          <div class="price-block">
+            <div class="incl">سعر نهائي شامل الشحن والجمارك</div>
+            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€973 <small>≈ 3,814 درهم</small></span></div>
+            <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,046 <small>≈ 4,188 ريال</small></span></div>
           </div>
-          <a class="btn" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+          <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
         </div>
       </article>
 
       <article class="card">
-        <div class="ph"><img src="assets/herno.jpg" alt="Herno معطف صوف بني رجالي"></div>
+        <div class="ph parallax"><img src="assets/herno-model.jpg" alt="موديل يرتدي معطف Herno الصوفي البني" style="object-position:center 12%"><span class="cnum" aria-hidden="true">06</span></div>
         <div class="body">
-          <div class="tag">HERNO · غير متوفر في الخليج</div>
+          <div class="tag">Herno · Boutique Piece</div>
           <h3>معطف Herno الصوفي البني</h3>
-          <p>قطعة بوتيك إيطالية من الصوف العذراء، غير موجودة في متاجر الخليج التي تخزن من Herno الجاكيتات المنتفخة فقط.</p>
-          <div class="prices">
-            <div class="row"><span>الإمارات</span><b>€963 ≈ 3,774 درهم</b></div>
-            <div class="row"><span>السعودية</span><b>€1,035 ≈ 4,143 ريال</b></div>
-            <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
+          <p class="story">قطعة بوتيك إيطالية من الصوف العذراء، غير موجودة في متاجر الخليج التي تخزن من Herno الجاكيتات المنتفخة فقط.</p>
+          <div class="price-block">
+            <div class="incl">سعر نهائي شامل الشحن والجمارك</div>
+            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€963 <small>≈ 3,774 درهم</small></span></div>
+            <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,035 <small>≈ 4,143 ريال</small></span></div>
           </div>
-          <a class="btn" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+          <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
         </div>
       </article>
 
       <article class="card">
-        <div class="ph"><img src="assets/bottega.jpg" alt="Bottega Veneta Orbit Flash سنيكرز أسود رجالي"></div>
+        <div class="ph parallax"><img src="assets/bottega.jpg" alt="Bottega Veneta Orbit Flash سنيكرز أسود رجالي"><span class="cnum" aria-hidden="true">07</span></div>
         <div class="body">
-          <div class="tag">BOTTEGA VENETA · أحذية رجالي</div>
+          <div class="tag">Bottega Veneta · Men's Shoes</div>
           <h3>سنيكرز Orbit Flash الأسود</h3>
-          <p>اللون الأسود نافد في متاجر الخليج المحلية، ومتوفر في إيطاليا حتى مقاس 46. بطانة جلد حمل مؤكدة كتابياً.</p>
-          <div class="prices">
-            <div class="row"><span>الإمارات</span><b>€1,235 ≈ 4,838 درهم</b></div>
-            <div class="row"><span>السعودية</span><b>€1,333 ≈ 5,334 ريال</b></div>
-            <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
+          <p class="story">اللون الأسود نافد في متاجر الخليج المحلية، ومتوفر في إيطاليا حتى مقاس 46. بطانة جلد حمل مؤكدة كتابياً.</p>
+          <div class="price-block">
+            <div class="incl">سعر نهائي شامل الشحن والجمارك</div>
+            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€1,235 <small>≈ 4,838 درهم</small></span></div>
+            <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,333 <small>≈ 5,334 ريال</small></span></div>
           </div>
-          <a class="btn" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+          <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
         </div>
       </article>
 
     </div>
-    <div class="note">نستقبل الآن طلبات قائمة يناير. الأسعار أعلاه تُؤكَّد كتابياً بعد فحص توفر مقاسك ومصدر الشراء، قبل أي دفع.</div>
-  </section>
+    <div class="note reveal">نستقبل الآن طلبات قائمة يناير. الأسعار أعلاه تُؤكَّد كتابياً بعد فحص توفر مقاسك ومصدر الشراء، قبل أي دفع.</div>
+  </div>
+</section>
 
-  <!-- FAQ -->
-  <section class="wrap" id="faq">
-    <div class="sec-head">
+<!-- STEPS -->
+<section class="steps-sec" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">How It Works</div>
+      <h2>كيف تطلب؟</h2>
+      <p>أربع خطوات واضحة، بلا مفاجآت وبلا رسوم خفية.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="steps" data-stagger>
+      <div class="step"><div class="num">01</div><h3>اكتب «طلب»</h3><p>أرسل لنا في رسائل إنستجرام: القطعة والمقاس والبلد.</p></div>
+      <div class="step"><div class="num">02</div><h3>تأكيد كتابي</h3><p>نؤكد لك التوفر والسعر النهائي كتابياً قبل أي دفع. عند الموافقة: دفعة أولى 50٪ فقط.</p></div>
+      <div class="step"><div class="num">03</div><h3>شراء وفحص</h3><p>نشتري القطعة ونرسل لك صورها الفعلية وفاتورة البوتيك وملصق الخامات لتوافق عليها.</p></div>
+      <div class="step"><div class="num">04</div><h3>شحن حتى بابك</h3><p>شحن مؤمن مع التتبع، وباقي المبلغ عند الشحن. لا شيء يُدفع عند الاستلام.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTHENTICITY -->
+<section class="dark" id="authenticity">
+  <div class="ghost" aria-hidden="true">AUTHENTIC</div>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Authenticity Promise</div>
+      <h2>وعد الأصالة والحلال</h2>
+      <p>الثقة تُبنى بالدليل، لا بالكلام.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="g-grid" data-stagger>
+      <div class="g-item">
+        <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z"/><path d="M9 8h6M9 12h6"/></svg>
+        <h3>فاتورة البوتيك الأصلية</h3>
+        <p>كل قطعة تصلك مع فاتورة البوتيك باسم الدار التي اشترينا منها — دليلك الكامل على الأصالة.</p>
+      </div>
+      <div class="g-item">
+        <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>بدون جلد خنزير نهائياً</h3>
+        <p>نفحص خامة بطانة كل حذاء كتابياً قبل عرضه. أي قطعة غير مؤكدة الخامات لا تُعرض أصلاً، مهما كانت مشهورة.</p>
+      </div>
+      <div class="g-item">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8.5 11l2 2 3.5-3.5"/></svg>
+        <h3>فحص قبل الشحن</h3>
+        <p>صور القطعة الفعلية وملصق المقاس والخامات تصلك قبل الشحن، وتوافق عليها بنفسك قبل أن تتحرك القطعة.</p>
+      </div>
+      <div class="g-item">
+        <svg viewBox="0 0 24 24"><path d="M12 3v18M6 8c0-1.7 2.7-3 6-3s6 1.3 6 3-2.7 3-6 3-6 1.3-6 3 2.7 3 6 3 6-1.3 6-3"/></svg>
+        <h3>دفع بلا فوائد</h3>
+        <p>على مرحلتين وبنفس السعر تماماً: 50٪ عند تأكيد الطلب، و50٪ عند الشحن. وشحن مؤمن بقيمة القطعة كاملة.</p>
+      </div>
+    </div>
+    <p class="promise reveal">إن لم تكن القطعة أصلية، تسترد مالك كاملاً</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">FAQ</div>
       <h2>أسئلة شائعة</h2>
       <div class="rule"></div>
     </div>
-    <div class="faq">
-      <details><summary>كم يستغرق التوصيل؟</summary><p>الشحن المؤمن يستغرق 3-5 أيام عمل، والإجمالي من تأكيد الطلب حتى بابك نحو 5-8 أيام (1-3 أيام للشراء والفحص، ثم الشحن). يصلك رقم التتبع فور الإرسال، ونؤكد المدة الدقيقة مع تأكيد طلبك.</p></details>
-      <details><summary>كيف أدفع؟ وهل توجد فوائد؟</summary><p>الدفع على مرحلتين وبنفس السعر تماماً وبدون أي فوائد أو زيادات: 50٪ عند تأكيد الطلب كتابياً، و50٪ بعد صور الفحص وعند الشحن، عبر وسيلة دفع موثقة تصلك تفاصيلها مع تأكيد الطلب. لا شيء يُدفع عند الاستلام.</p></details>
-      <details><summary>هل السعر شامل الجمارك والضريبة؟</summary><p>نعم. سعرنا نهائي ويشمل القطعة والشحن المؤمن والجمارك والضريبة ورسم التوفير. نخلّص الجمارك نيابة عنك عند الوصول. للشحن إلى السعودية نحتاج رقم هوية المستلم لإتمام التخليص، ونطلبه عند تأكيد الطلب فقط.</p></details>
-      <details><summary>كيف أتأكد أن القطعة أصلية وحلال الخامات؟</summary><p>كل قطعة بفاتورة البوتيك الأصلية باسم الدار، ونفحص خامة بطانة كل حذاء كتابياً قبل عرضه — بدون جلد خنزير نهائياً، وغير المؤكد لا يُعرض. قبل الشحن تصلك صور القطعة الفعلية وملصق الخامات لتوافق عليها بنفسك.</p></details>
-      <details><summary>ماذا لو أخطأت في المقاس؟</summary><p>نؤكد المقاس معك بالسنتيمتر قبل الشراء — طول القدم للأحذية، والصدر والطول للملابس — حتى نضمن المقاس الصحيح من البداية. وأي حالة مقاس تُعالج فردياً وبإنصاف بحسب ظروفها.</p></details>
-      <details><summary>متى يبدأ تنفيذ الطلبات؟</summary><p>نستقبل الآن طلبات قائمة يناير ونحجز أماكن العملاء. نؤكد لك التوفر والسعر النهائي كتابياً، ويبدأ توفير قطعتك بعد تأكيدك. لن نطلب أي دفع قبل تأكيد طلبك كتابياً.</p></details>
+    <div class="faq" data-stagger>
+      <details><summary>كم يستغرق التوصيل؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>الشحن المؤمن يستغرق 3-5 أيام عمل، والإجمالي من تأكيد الطلب حتى بابك نحو 5-8 أيام (1-3 أيام للشراء والفحص، ثم الشحن). يصلك رقم التتبع فور الإرسال، ونؤكد المدة الدقيقة مع تأكيد طلبك.</p></div></details>
+      <details><summary>كيف أدفع؟ وهل توجد فوائد؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>الدفع على مرحلتين وبنفس السعر تماماً وبدون أي فوائد أو زيادات: 50٪ عند تأكيد الطلب كتابياً، و50٪ بعد صور الفحص وعند الشحن، عبر وسيلة دفع موثقة تصلك تفاصيلها مع تأكيد الطلب. لا شيء يُدفع عند الاستلام.</p></div></details>
+      <details><summary>هل السعر شامل الجمارك والضريبة؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>نعم. سعرنا نهائي ويشمل القطعة والشحن المؤمن والجمارك والضريبة ورسم التوفير. نخلّص الجمارك نيابة عنك عند الوصول. للشحن إلى السعودية نحتاج رقم هوية المستلم لإتمام التخليص، ونطلبه عند تأكيد الطلب فقط.</p></div></details>
+      <details><summary>كيف أتأكد أن القطعة أصلية وحلال الخامات؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>كل قطعة بفاتورة البوتيك الأصلية باسم الدار، ونفحص خامة بطانة كل حذاء كتابياً قبل عرضه — بدون جلد خنزير نهائياً، وغير المؤكد لا يُعرض. قبل الشحن تصلك صور القطعة الفعلية وملصق الخامات لتوافق عليها بنفسك. وإن لم تكن القطعة أصلية، تسترد مالك كاملاً.</p></div></details>
+      <details><summary>ماذا لو أخطأت في المقاس؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>نؤكد المقاس معك بالسنتيمتر قبل الشراء — طول القدم للأحذية، والصدر والطول للملابس — حتى نضمن المقاس الصحيح من البداية. وأي حالة مقاس تُعالج فردياً وبإنصاف بحسب ظروفها.</p></div></details>
+      <details><summary>متى يبدأ تنفيذ الطلبات؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>نستقبل الآن طلبات قائمة يناير ونحجز أماكن العملاء. نؤكد لك التوفر والسعر النهائي كتابياً، ويبدأ توفير قطعتك بعد تأكيدك. لن نطلب أي دفع قبل تأكيد طلبك كتابياً.</p></div></details>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Final CTA -->
-  <section class="wrap final">
-    <h2>مقاسك نفد في الخليج؟</h2>
-    <p>أخبرنا بالقطعة والمقاس والبلد، وسنؤكد لك التوفر والسعر النهائي كتابياً قبل أي دفع.</p>
-    <a class="btn" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اكتب «طلب» على إنستجرام</a>
-  </section>
+<!-- FINAL -->
+<section class="final">
+  <div class="final-bg"><img src="assets/herno-model.jpg" alt="" aria-hidden="true"></div>
+  <div class="final-shade"></div>
+  <div class="inner">
+    <h2 class="reveal">مقاسك نفد <span class="gold">في الخليج؟</span></h2>
+    <p class="reveal">أخبرنا بالقطعة والمقاس والبلد، وسنؤكد لك التوفر والسعر النهائي كتابياً قبل أي دفع.</p>
+    <a class="btn solid reveal" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اكتب «طلب» على إنستجرام</a>
+  </div>
+</section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="serif">KHATWA ROMA</div>
-    <div>خطوة روما — تسوق شخصي فاخر من روما إلى الإمارات والسعودية</div>
-    <div style="margin-top:6px;"><a href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">@khatwa.roma</a> · <a href="mailto:khatwaroma@gmail.com">khatwaroma@gmail.com</a></div>
+    <div class="wm">KHATWA <em>ROMA</em></div>
+    <p class="tagline">خطوة روما — تسوق شخصي فاخر من روما إلى الإمارات والسعودية</p>
+    <div class="links">
+      <a href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">@khatwa.roma</a>
+      <a href="mailto:khatwaroma@gmail.com">khatwaroma@gmail.com</a>
+    </div>
+    <p class="fine">أسعار نهائية شاملة الشحن والجمارك · تُؤكَّد كتابياً قبل أي دفع</p>
   </div>
 </footer>
 
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Nav blur on scroll */
+  var nav = document.getElementById("nav");
+  function onNav(){ nav.classList.toggle("scrolled", window.scrollY > 24); }
+  onNav();
+  window.addEventListener("scroll", onNav, {passive:true});
+
+  /* Reveal on scroll (incl. clip reveals) */
+  var targets = document.querySelectorAll(".reveal, .stage .media, [data-stagger]");
+  if (reduced || !("IntersectionObserver" in window)) {
+    targets.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold: 0.12, rootMargin: "0px 0px -6% 0px"});
+    targets.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Parallax on images */
+  if (!reduced) {
+    var px = Array.prototype.slice.call(document.querySelectorAll(".parallax img"));
+    var ticking = false;
+    function update(){
+      var vh = window.innerHeight;
+      px.forEach(function(img){
+        var r = img.parentElement.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) return;
+        var progress = (r.top + r.height/2 - vh/2) / vh;
+        var shift = (-progress * 30).toFixed(1);
+        img.style.transform = "scale(1.16) translateY(" + shift + "px)";
+      });
+      ticking = false;
+    }
+    function request(){ if (!ticking){ ticking = true; requestAnimationFrame(update); } }
+    window.addEventListener("scroll", request, {passive:true});
+    window.addEventListener("resize", request, {passive:true});
+    update();
+  }
+
+  /* Smooth FAQ open */
+  document.querySelectorAll("details").forEach(function(d){
+    var ans = d.querySelector(".ans");
+    if (!ans || reduced) return;
+    d.addEventListener("toggle", function(){
+      if (d.open) {
+        ans.style.height = "0px";
+        requestAnimationFrame(function(){
+          ans.style.transition = "height .55s cubic-bezier(.16,1,.3,1)";
+          ans.style.height = ans.scrollHeight + "px";
+          ans.addEventListener("transitionend", function h(){
+            ans.style.height = "auto"; ans.style.transition = "";
+            ans.removeEventListener("transitionend", h);
+          });
+        });
+      }
+    });
+  });
+})();
+</script>
 </body>
 </html>
