@@ -194,6 +194,20 @@ section{padding:110px 0;position:relative}
 .note{max-width:780px;margin:46px auto 0;text-align:center;border:1px solid rgba(201,162,39,.4);background:rgba(201,162,39,.07);padding:20px 26px;font-size:15.5px;color:var(--gold-pale)}
 @media(max-width:840px){.grid{grid-template-columns:1fr}.card .ph img{height:320px}}
 
+/* ============ ENTRY EDIT ============ */
+.entry-sec{background:radial-gradient(ellipse at 18% 0%,rgba(201,162,39,.13),transparent 42%),linear-gradient(165deg,#131E18 0%,#0B100E 58%,#090D0B 100%);border-top:1px solid var(--line-d)}
+.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.entry-card .ph{background:var(--paper)}
+.entry-card .ph img{height:330px;object-fit:contain;object-position:center;background:var(--paper)}
+.entry-card:hover .ph img{transform:scale(1.03)}
+.entry-card .ph .cnum{-webkit-text-stroke:1.3px rgba(126,95,42,.82)}
+.entry-card .ph .demand{position:absolute;top:16px;inset-inline-start:16px;background:rgba(11,16,14,.88);color:var(--gold-soft);border:1px solid rgba(201,162,39,.55);padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:800;backdrop-filter:blur(8px)}
+.entry-card .proof{margin-top:14px;padding:12px 14px;border-inline-start:2px solid var(--gold);background:rgba(201,162,39,.07);color:var(--gold-pale);font-size:14px;line-height:1.75}
+.entry-card .price-row .amount{font-size:20px}
+.entry-note{max-width:900px;margin:38px auto 0;text-align:center;color:var(--muted-d);font-size:15.5px}
+.entry-note b{color:var(--gold-soft)}
+@media(max-width:1020px){.entry-grid{grid-template-columns:1fr;max-width:680px;margin:0 auto}.entry-card .ph img{height:320px}}
+
 /* ============ STEPS ============ */
 .steps-sec{background:linear-gradient(170deg,var(--paper),var(--cream));color:var(--ink)}
 .steps-sec .sec-head p{color:var(--muted-l)}
@@ -273,6 +287,7 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
     </a>
     <div class="nav-links">
       <a href="#pieces">القطع</a>
+      <a href="#entry">قطع البداية</a>
       <a href="#how">كيف تطلب</a>
       <a href="#authenticity">الأصالة</a>
       <a href="#faq">الأسئلة</a>
@@ -297,7 +312,7 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
     <div class="hero-meta">
       <span><b>100%</b> أصلي بفاتورة البوتيك</span>
       <span><b>0</b> جلد خنزير — خامات مؤكدة</span>
-      <span><b>50/50</b> دفع بلا فوائد</span>
+      <span><b>PayPal</b> دفع آمن محمي</span>
       <span><b>3-5</b> أيام شحن مؤمن</span>
     </div>
   </div>
@@ -498,6 +513,70 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
   </div>
 </section>
 
+<!-- ENTRY EDIT -->
+<section class="entry-sec" id="entry">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">The Entry Edit</div>
+      <h2>قطع البداية — أسعار أخف، نفس الوعد</h2>
+      <p>قطع عليها طلب حقيقي في الخليج، بأسعار أخف لبداية أسهل — مع نفس فحص الأصالة والخامات، وسعر نهائي يُؤكَّد كتابياً قبل أي دفع.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="entry-grid" data-stagger>
+
+      <article class="card entry-card">
+        <div class="ph"><img src="assets/entry-1906d.jpg" alt="New Balance 1906D Protection Pack رمادي رجالي"><span class="demand">الأكثر طلباً</span><span class="cnum" aria-hidden="true">08</span></div>
+        <div class="body">
+          <div class="tag">New Balance · Men's Shoes</div>
+          <h3>1906D Protection Pack — رمادي</h3>
+          <p class="story">الأكثر طلباً في دبي، وقوائمه نافدة في Ounass. نوفّر مقاسك من أوروبا قبل نفاد المخزون.</p>
+          <div class="proof">بطانة قماش موثقة، وفحص بالصور قبل الشحن.</div>
+          <div class="price-block">
+            <div class="incl">سعر نهائي شامل الشحن والجمارك والضريبة</div>
+            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€259 <small>≈ 1,015 درهم</small></span></div>
+            <div class="price-row"><span class="where">السعودية</span><span class="amount">€279 <small>≈ 1,117 ريال</small></span></div>
+          </div>
+          <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+        </div>
+      </article>
+
+      <article class="card entry-card">
+        <div class="ph"><img src="assets/entry-samba.jpg" alt="Adidas Samba OG كريمي حريمي"><span class="demand">نافد في الخليج</span><span class="cnum" aria-hidden="true">09</span></div>
+        <div class="body">
+          <div class="tag">Adidas · Women's Shoes</div>
+          <h3>Samba OG — كريمي حريمي</h3>
+          <p class="story">نافد في نمشي بنفس الكود ID0478، ومتوفر بمقاسات مختارة في أوروبا.</p>
+          <div class="proof">خامات موثقة قبل العرض، وتأكيد المقاس بالسنتيمتر قبل الشراء.</div>
+          <div class="price-block">
+            <div class="incl">سعر نهائي شامل الشحن والجمارك والضريبة</div>
+            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€199 <small>≈ 780 درهم</small></span></div>
+            <div class="price-row"><span class="where">السعودية</span><span class="amount">€219 <small>≈ 876 ريال</small></span></div>
+          </div>
+          <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+        </div>
+      </article>
+
+      <article class="card entry-card">
+        <div class="ph"><img src="assets/entry-gelnyc.jpg" alt="Asics Gel-NYC كريمي"><span class="demand">طلب قوي</span><span class="cnum" aria-hidden="true">10</span></div>
+        <div class="body">
+          <div class="tag">Asics · Gel-NYC</div>
+          <h3>Gel-NYC — كريمي</h3>
+          <p class="story">اللون الأصلي نافد في الخليج، والطلب عليه قوي في إعادة البيع.</p>
+          <div class="proof">بطانة قماش موثقة، ونفحص ملصق العلبة قبل تأكيد الطلب.</div>
+          <div class="price-block">
+            <div class="incl">سعر نهائي شامل الشحن والجمارك والضريبة</div>
+            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€269 <small>≈ 1,054 درهم</small></span></div>
+            <div class="price-row"><span class="where">السعودية</span><span class="amount">€289 <small>≈ 1,157 ريال</small></span></div>
+          </div>
+          <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
+        </div>
+      </article>
+
+    </div>
+    <p class="entry-note reveal">أسعار قطع البداية نهائية شاملة الشحن والجمارك والضريبة، وتُؤكَّد كتابياً بعد فحص مقاسك ومصدر الشراء. <b>الدفع الآمن عبر PayPal</b>، ولا شيء عند الاستلام.</p>
+  </div>
+</section>
+
 <!-- STEPS -->
 <section class="steps-sec" id="how">
   <div class="wrap">
@@ -509,9 +588,9 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
     </div>
     <div class="steps" data-stagger>
       <div class="step"><div class="num">01</div><h3>اكتب «طلب»</h3><p>أرسل لنا في رسائل إنستجرام: القطعة والمقاس والبلد.</p></div>
-      <div class="step"><div class="num">02</div><h3>تأكيد كتابي</h3><p>نؤكد لك التوفر والسعر النهائي كتابياً قبل أي دفع. عند الموافقة: دفعة أولى 50٪ فقط.</p></div>
+      <div class="step"><div class="num">02</div><h3>تأكيد كتابي</h3><p>نؤكد لك التوفر والسعر النهائي كتابياً قبل أي دفع. عند موافقتك تصلك فاتورة PayPal رسمية بالمبلغ كاملاً — دفعة واحدة، بلا فوائد وبلا تقسيط.</p></div>
       <div class="step"><div class="num">03</div><h3>شراء وفحص</h3><p>نشتري القطعة ونرسل لك صورها الفعلية وفاتورة البوتيك وملصق الخامات لتوافق عليها.</p></div>
-      <div class="step"><div class="num">04</div><h3>شحن حتى بابك</h3><p>شحن مؤمن مع التتبع، وباقي المبلغ عند الشحن. لا شيء يُدفع عند الاستلام.</p></div>
+      <div class="step"><div class="num">04</div><h3>شحن حتى بابك</h3><p>شحن مؤمن مع التتبع وتوقيع عند الاستلام. لا شيء يُدفع عند الاستلام، ودفعتك محمية حتى تصلك قطعتك.</p></div>
     </div>
   </div>
 </section>
@@ -544,8 +623,8 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
       </div>
       <div class="g-item">
         <svg viewBox="0 0 24 24"><path d="M12 3v18M6 8c0-1.7 2.7-3 6-3s6 1.3 6 3-2.7 3-6 3-6 1.3-6 3 2.7 3 6 3 6-1.3 6-3"/></svg>
-        <h3>دفع بلا فوائد</h3>
-        <p>على مرحلتين وبنفس السعر تماماً: 50٪ عند تأكيد الطلب، و50٪ عند الشحن. وشحن مؤمن بقيمة القطعة كاملة.</p>
+        <h3>دفع آمن ومحمي</h3>
+        <p>دفعة واحدة عبر PayPal، محمية ببرنامج حماية المشتري: إن لم تصلك القطعة أو وصلتك مختلفة عما اتفقنا عليه كتابياً، تسترد مبلغك عبر PayPal. بلا فوائد، وبلا تقسيط، وبلا أي مبلغ عند الاستلام. وشحن مؤمن بقيمة القطعة كاملة.</p>
       </div>
     </div>
     <p class="promise reveal">إن لم تكن القطعة أصلية، تسترد مالك كاملاً</p>
@@ -562,7 +641,7 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
     </div>
     <div class="faq" data-stagger>
       <details><summary>كم يستغرق التوصيل؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>الشحن المؤمن يستغرق 3-5 أيام عمل، والإجمالي من تأكيد الطلب حتى بابك نحو 5-8 أيام (1-3 أيام للشراء والفحص، ثم الشحن). يصلك رقم التتبع فور الإرسال، ونؤكد المدة الدقيقة مع تأكيد طلبك.</p></div></details>
-      <details><summary>كيف أدفع؟ وهل توجد فوائد؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>الدفع على مرحلتين وبنفس السعر تماماً وبدون أي فوائد أو زيادات: 50٪ عند تأكيد الطلب كتابياً، و50٪ بعد صور الفحص وعند الشحن، عبر وسيلة دفع موثقة تصلك تفاصيلها مع تأكيد الطلب. لا شيء يُدفع عند الاستلام.</p></div></details>
+      <details><summary>كيف أدفع؟ وهل توجد فوائد؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>الدفع دفعة واحدة عبر PayPal بعد تأكيد طلبك كتابياً، وبلا أي فوائد أو تقسيط أو زيادات. دفعتك محمية ببرنامج حماية المشتري في PayPal: إن لم تصلك القطعة، أو وصلتك مختلفة عما اتفقنا عليه، يمكنك استرداد مبلغك عبر PayPal. وللطلبات الكبيرة نوفر خيار الدفع عبر Escrow.com، حيث يبقى المبلغ محجوزاً لدى وسيط مستقل ولا يُفرج عنه إلا بعد تأكيدك الاستلام. لا شيء يُدفع عند الاستلام.</p></div></details>
       <details><summary>هل السعر شامل الجمارك والضريبة؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>نعم. سعرنا نهائي ويشمل القطعة والشحن المؤمن والجمارك والضريبة ورسم التوفير. نخلّص الجمارك نيابة عنك عند الوصول. للشحن إلى السعودية نحتاج رقم هوية المستلم لإتمام التخليص، ونطلبه عند تأكيد الطلب فقط.</p></div></details>
       <details><summary>كيف أتأكد أن القطعة أصلية وحلال الخامات؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>كل قطعة بفاتورة البوتيك الأصلية باسم الدار، ونفحص خامة بطانة كل حذاء كتابياً قبل عرضه — بدون جلد خنزير نهائياً، وغير المؤكد لا يُعرض. قبل الشحن تصلك صور القطعة الفعلية وملصق الخامات لتوافق عليها بنفسك. وإن لم تكن القطعة أصلية، تسترد مالك كاملاً.</p></div></details>
       <details><summary>ماذا لو أخطأت في المقاس؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>نؤكد المقاس معك بالسنتيمتر قبل الشراء — طول القدم للأحذية، والصدر والطول للملابس — حتى نضمن المقاس الصحيح من البداية. وأي حالة مقاس تُعالج فردياً وبإنصاف بحسب ظروفها.</p></div></details>
