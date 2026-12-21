@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>خطوة روما — Khatwa Roma | تسوق شخصي فاخر من روما</title>
-<meta name="description" content="تسوق شخصي فاخر من روما إلى الإمارات والسعودية: ماركات أصلية بفاتورة البوتيك، بدون جلد خنزير، بسعر نهائي شامل الشحن والجمارك.">
+<meta name="description" content="تسوق شخصي فاخر من روما إلى الإمارات والسعودية: ماركات أصلية بفاتورة البوتيك، بدون جلد خنزير، بأسعار أقل من أسعار الإمارات والسعودية — والسعر النهائي الشامل يُؤكَّد كتابياً قبل أي دفع.">
 <style>
 :root{
   --night:#0B100E; --deep:#16231D; --deep2:#1D2E26;
@@ -136,13 +136,10 @@ section{padding:110px 0;position:relative}
 .stage-bronze{background:linear-gradient(160deg,#2B2113 0%,#1E1709 60%,#150F05 100%)}
 .stage-light{background:linear-gradient(170deg,var(--paper) 0%,var(--cream) 100%);color:var(--ink)}
 .stage-light .sec-head p,.stage-light .story{color:var(--muted-l)}
-.stage-light .price-row{border-color:var(--line-l)}
 .stage-light .incl{color:var(--muted-l)}
 .stage-light .btn.solid{background:var(--deep);color:var(--ivory);box-shadow:0 12px 30px rgba(22,35,29,.25)}
 .stage-light .btn.solid:hover{background:var(--bronze)}
 .stage-light .specs li{color:var(--bronze);border-color:rgba(126,95,42,.4)}
-.stage-light .price-row .amount{color:var(--ink)}
-.stage-light .price-row .amount small{color:var(--muted-l)}
 .stage .grid2{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(30px,5.5vw,80px);align-items:center}
 .stage.flip .media{order:2}
 .stage .media{position:relative}
@@ -161,11 +158,12 @@ section{padding:110px 0;position:relative}
 .specs li{font-size:15px;font-weight:600;color:var(--gold-pale);display:flex;align-items:center;gap:12px}
 .specs li::before{content:"";width:22px;height:1.5px;background:var(--gold);flex:none}
 .price-block{margin-top:26px;max-width:480px}
-.price-block .incl{font-size:14px;color:var(--muted-d);margin-bottom:10px}
-.price-row{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line-d)}
-.price-row .where{font-weight:700;font-size:15.5px}
-.price-row .amount{font-family:var(--serif);font-size:26px;font-weight:700;direction:ltr;color:var(--gold-soft);white-space:nowrap}
-.price-row .amount small{font-size:15px;color:var(--muted-d);font-weight:400}
+.diff-line{font-size:19px;font-weight:800;color:var(--gold-soft);padding:14px 0;border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d)}
+.ask-line{font-size:14.5px;color:var(--muted-d);margin-top:12px;line-height:1.8}
+.ask-line b{color:var(--gold-pale)}
+.stage-light .diff-line{color:var(--bronze);border-color:var(--line-l)}
+.stage-light .ask-line{color:var(--muted-l)}
+.stage-light .ask-line b{color:var(--ink)}
 .stage .btn{margin-top:26px}
 @media(max-width:900px){
   .stage{padding:76px 0}
@@ -189,24 +187,23 @@ section{padding:110px 0;position:relative}
 .card h3{font-size:23px;font-weight:800;margin:9px 0 7px;line-height:1.45}
 .card .story{color:var(--muted-d);font-size:15.5px;flex:1}
 .card .price-block{max-width:none;margin-top:18px}
-.card .price-row .amount{font-size:21px}
+.card .diff-line{font-size:17px}
 .card .btn{margin-top:18px;justify-content:center;padding:13px 26px;font-size:15.5px}
 .note{max-width:780px;margin:46px auto 0;text-align:center;border:1px solid rgba(201,162,39,.4);background:rgba(201,162,39,.07);padding:20px 26px;font-size:15.5px;color:var(--gold-pale)}
 @media(max-width:840px){.grid{grid-template-columns:1fr}.card .ph img{height:320px}}
 
-/* ============ ENTRY EDIT ============ */
-.entry-sec{background:radial-gradient(ellipse at 18% 0%,rgba(201,162,39,.13),transparent 42%),linear-gradient(165deg,#131E18 0%,#0B100E 58%,#090D0B 100%);border-top:1px solid var(--line-d)}
-.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.entry-card .ph{background:var(--paper)}
-.entry-card .ph img{height:330px;object-fit:contain;object-position:center;background:var(--paper)}
-.entry-card:hover .ph img{transform:scale(1.03)}
-.entry-card .ph .cnum{-webkit-text-stroke:1.3px rgba(126,95,42,.82)}
-.entry-card .ph .demand{position:absolute;top:16px;inset-inline-start:16px;background:rgba(11,16,14,.88);color:var(--gold-soft);border:1px solid rgba(201,162,39,.55);padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:800;backdrop-filter:blur(8px)}
-.entry-card .proof{margin-top:14px;padding:12px 14px;border-inline-start:2px solid var(--gold);background:rgba(201,162,39,.07);color:var(--gold-pale);font-size:14px;line-height:1.75}
-.entry-card .price-row .amount{font-size:20px}
-.entry-note{max-width:900px;margin:38px auto 0;text-align:center;color:var(--muted-d);font-size:15.5px}
-.entry-note b{color:var(--gold-soft)}
-@media(max-width:1020px){.entry-grid{grid-template-columns:1fr;max-width:680px;margin:0 auto}.entry-card .ph img{height:320px}}
+/* ============ LUXURY SHOES ============ */
+.lux-sec{background:radial-gradient(ellipse at 18% 0%,rgba(201,162,39,.13),transparent 42%),linear-gradient(165deg,#131E18 0%,#0B100E 58%,#090D0B 100%);border-top:1px solid var(--line-d)}
+.lux-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.lux-card .ph{background:var(--paper)}
+.lux-card .ph img{height:330px;object-fit:contain;object-position:center;background:var(--paper);padding:18px}
+.lux-card:hover .ph img{transform:scale(1.03)}
+.lux-card .ph .cnum{-webkit-text-stroke:1.3px rgba(126,95,42,.82)}
+.lux-card .ph .demand{position:absolute;top:16px;inset-inline-start:16px;background:rgba(11,16,14,.88);color:var(--gold-soft);border:1px solid rgba(201,162,39,.55);padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:800;backdrop-filter:blur(8px)}
+.lux-card .proof{margin-top:14px;padding:12px 14px;border-inline-start:2px solid var(--gold);background:rgba(201,162,39,.07);color:var(--gold-pale);font-size:14px;line-height:1.75}
+.lux-note{max-width:900px;margin:38px auto 0;text-align:center;color:var(--muted-d);font-size:15.5px}
+.lux-note b{color:var(--gold-soft)}
+@media(max-width:1020px){.lux-grid{grid-template-columns:1fr;max-width:680px;margin:0 auto}.lux-card .ph img{height:320px}}
 
 /* ============ STEPS ============ */
 .steps-sec{background:linear-gradient(170deg,var(--paper),var(--cream));color:var(--ink)}
@@ -287,7 +284,7 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
     </a>
     <div class="nav-links">
       <a href="#pieces">القطع</a>
-      <a href="#entry">قطع البداية</a>
+      <a href="#luxury-shoes">أحذية فاخرة</a>
       <a href="#how">كيف تطلب</a>
       <a href="#authenticity">الأصالة</a>
       <a href="#faq">الأسئلة</a>
@@ -304,7 +301,7 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
   <div class="hero-inner">
     <div class="kicker">Personal Shopping · Rome to the Gulf</div>
     <h1>من روما…<br>إلى <span class="gold">بابك في الخليج</span></h1>
-    <p class="lead">نشتري لك من البوتيكات الإيطالية الأصلية المقاسات والألوان التي نفدت في الخليج، ونوصلها إليك بسعر نهائي واحد شامل الشحن والجمارك والضريبة — ولا شيء عند الاستلام.</p>
+    <p class="lead">نشتري لك من البوتيكات الإيطالية الأصلية المقاسات والألوان التي نفدت في الخليج، ونوصلها إليك بسعر أقل من أسعار الإمارات والسعودية — شامل الشحن والجمارك والضريبة، ولا شيء عند الاستلام. اكتب «طلب» لمعرفة سعر قطعتك.</p>
     <div class="cta-row">
       <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اكتب «طلب» في الرسائل</a>
       <a class="btn ghost" href="#pieces">تصفح القطع الحالية</a>
@@ -339,7 +336,7 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
       </div>
       <div class="t">
         <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c-.7-1-1.7-1.5-3-1.5-1.8 0-3 1-3 2.3 0 3.4 6 1.7 6 4.4 0 1.3-1.3 2.3-3 2.3-1.4 0-2.5-.6-3.2-1.7"/></svg>
-        <b>سعر نهائي شامل</b><span>القطعة والشحن والجمارك والضريبة</span>
+        <b>سعر أقل من الخليج</b><span>بفرق واضح عن أسعار الإمارات والسعودية</span>
       </div>
       <div class="t">
         <svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>
@@ -356,7 +353,7 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
     <div class="sec-head reveal">
       <div class="kicker">The January List</div>
       <h2>قطع قائمة يناير</h2>
-      <p>أسعار نهائية شاملة الشحن والجمارك والضريبة. تُؤكَّد كتابياً قبل أي دفع.</p>
+      <p>كل قطعة متوفرة بسعر أقل من أسعار الإمارات والسعودية. اكتب «طلب» لمعرفة السعر، ونؤكد التوفر والسعر النهائي الشامل كتابياً قبل أي دفع.</p>
       <div class="rule"></div>
     </div>
   </div>
@@ -377,9 +374,8 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
         <p class="story">خارجاً وبطانةً ونعلاً من جلد العجل. المقاسات النصفية و44-47 تنفد سريعاً في الخليج، ومخزون إيطاليا أعمق.</p>
         <ul class="specs"><li>جلد عجل 100٪</li><li>بطانة مؤكدة كتابياً</li><li>مقاسات نصفية متوفرة</li></ul>
         <div class="price-block">
-          <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
-          <div class="price-row"><span class="where">الإمارات</span><span class="amount">€999 <small>≈ 3,914 درهم</small></span></div>
-          <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,109 <small>≈ 4,438 ريال</small></span></div>
+          <div class="diff-line">متوفر بسعر أقل من أسعار الإمارات والسعودية 🇦🇪🇸🇦</div>
+          <p class="ask-line">اكتب <b>«طلب»</b> لمعرفة السعر — نؤكد التوفر والسعر النهائي الشامل الشحن والجمارك والضريبة كتابياً قبل أي دفع، ولا شيء عند الاستلام.</p>
         </div>
         <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
       </div>
@@ -402,9 +398,8 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
         <p class="story">صوف فائق النعومة بقصّة نظيفة. نؤكد مقاسك بالسنتيمتر قبل الشراء حتى تصلك كما تريد تماماً.</p>
         <ul class="specs"><li>صوف فائق النعومة</li><li>قياس بالسنتيمتر قبل الشراء</li><li>فحص بالصور قبل الشحن</li></ul>
         <div class="price-block">
-          <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
-          <div class="price-row"><span class="where">الإمارات</span><span class="amount">€999 <small>≈ 3,914 درهم</small></span></div>
-          <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,089 <small>≈ 4,358 ريال</small></span></div>
+          <div class="diff-line">متوفرة بسعر أقل من أسعار الإمارات والسعودية 🇦🇪🇸🇦</div>
+          <p class="ask-line">اكتب <b>«طلب»</b> لمعرفة السعر — نؤكد التوفر والسعر النهائي الشامل الشحن والجمارك والضريبة كتابياً قبل أي دفع، ولا شيء عند الاستلام.</p>
         </div>
         <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
       </div>
@@ -427,9 +422,8 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
         <p class="story">خفيف ومناسب لأجواء الخليج، بشريط Web الأيقوني على أطراف الياقة. قطن — خامات مؤكدة قبل العرض.</p>
         <ul class="specs"><li>قطن خفيف</li><li>شريط Web الأيقوني</li><li>مناسب لطوال السنة</li></ul>
         <div class="price-block">
-          <div class="incl">سعر نهائي شامل الشحن والجمارك — ولا شيء عند الاستلام</div>
-          <div class="price-row"><span class="where">الإمارات</span><span class="amount">€772 <small>≈ 3,025 درهم</small></span></div>
-          <div class="price-row"><span class="where">السعودية</span><span class="amount">€849 <small>≈ 3,398 ريال</small></span></div>
+          <div class="diff-line">متوفر بسعر أقل من أسعار الإمارات والسعودية 🇦🇪🇸🇦</div>
+          <p class="ask-line">اكتب <b>«طلب»</b> لمعرفة السعر — نؤكد التوفر والسعر النهائي الشامل الشحن والجمارك والضريبة كتابياً قبل أي دفع، ولا شيء عند الاستلام.</p>
         </div>
         <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
       </div>
@@ -455,9 +449,8 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
           <h3>جاكيت Moncler Cuvellier الأسود</h3>
           <p class="story">إصدار حصري أوروبي غير مدرج في متاجر الخليج. بحثنا عنه في Ounass ومتجر Moncler الإمارات: غير موجود.</p>
           <div class="price-block">
-            <div class="incl">سعر نهائي شامل الشحن والجمارك</div>
-            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€1,235 <small>≈ 4,838 درهم</small></span></div>
-            <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,333 <small>≈ 5,334 ريال</small></span></div>
+            <div class="diff-line">متوفر بسعر أقل من أسعار الإمارات والسعودية 🇦🇪🇸🇦</div>
+            <p class="ask-line">اكتب <b>«طلب»</b> لمعرفة السعر — نؤكد التوفر والسعر النهائي الشامل كتابياً قبل أي دفع.</p>
           </div>
           <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
         </div>
@@ -470,9 +463,8 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
           <h3>سنيكرز Replica البني — حريمي</h3>
           <p class="story">اللون البني بنعل العسل نافد في Ounass الإمارات والسعودية، ومتوفر في إيطاليا. بطانة جلد عجل وقطن مؤكدة كتابياً.</p>
           <div class="price-block">
-            <div class="incl">سعر نهائي شامل الشحن والجمارك</div>
-            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€973 <small>≈ 3,814 درهم</small></span></div>
-            <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,046 <small>≈ 4,188 ريال</small></span></div>
+            <div class="diff-line">متوفر بسعر أقل من أسعار الإمارات والسعودية 🇦🇪🇸🇦</div>
+            <p class="ask-line">اكتب <b>«طلب»</b> لمعرفة السعر — نؤكد التوفر والسعر النهائي الشامل كتابياً قبل أي دفع.</p>
           </div>
           <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
         </div>
@@ -485,9 +477,8 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
           <h3>معطف Herno الصوفي البني</h3>
           <p class="story">قطعة بوتيك إيطالية من الصوف العذراء، غير موجودة في متاجر الخليج التي تخزن من Herno الجاكيتات المنتفخة فقط.</p>
           <div class="price-block">
-            <div class="incl">سعر نهائي شامل الشحن والجمارك</div>
-            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€963 <small>≈ 3,774 درهم</small></span></div>
-            <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,035 <small>≈ 4,143 ريال</small></span></div>
+            <div class="diff-line">متوفر بسعر أقل من أسعار الإمارات والسعودية 🇦🇪🇸🇦</div>
+            <p class="ask-line">اكتب <b>«طلب»</b> لمعرفة السعر — نؤكد التوفر والسعر النهائي الشامل كتابياً قبل أي دفع.</p>
           </div>
           <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
         </div>
@@ -500,80 +491,76 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
           <h3>سنيكرز Orbit Flash الأسود</h3>
           <p class="story">اللون الأسود نافد في متاجر الخليج المحلية، ومتوفر في إيطاليا حتى مقاس 46. بطانة جلد حمل مؤكدة كتابياً.</p>
           <div class="price-block">
-            <div class="incl">سعر نهائي شامل الشحن والجمارك</div>
-            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€1,235 <small>≈ 4,838 درهم</small></span></div>
-            <div class="price-row"><span class="where">السعودية</span><span class="amount">€1,333 <small>≈ 5,334 ريال</small></span></div>
+            <div class="diff-line">متوفر بسعر أقل من أسعار الإمارات والسعودية 🇦🇪🇸🇦</div>
+            <p class="ask-line">اكتب <b>«طلب»</b> لمعرفة السعر — نؤكد التوفر والسعر النهائي الشامل كتابياً قبل أي دفع.</p>
           </div>
           <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
         </div>
       </article>
 
     </div>
-    <div class="note reveal">نستقبل الآن طلبات قائمة يناير. الأسعار أعلاه تُؤكَّد كتابياً بعد فحص توفر مقاسك ومصدر الشراء، قبل أي دفع.</div>
+    <div class="note reveal">نستقبل الآن طلبات قائمة يناير. اكتب «طلب» لمعرفة سعر قطعتك، ونؤكد التوفر والسعر النهائي كتابياً بعد فحص مقاسك ومصدر الشراء، قبل أي دفع.</div>
   </div>
 </section>
 
-<!-- ENTRY EDIT -->
-<section class="entry-sec" id="entry">
+<!-- LUXURY SHOES -->
+<section class="lux-sec" id="luxury-shoes">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="kicker">The Entry Edit</div>
-      <h2>قطع البداية — أسعار أخف، نفس الوعد</h2>
-      <p>قطع عليها طلب حقيقي في الخليج، بأسعار أخف لبداية أسهل — مع نفس فحص الأصالة والخامات، وسعر نهائي يُؤكَّد كتابياً قبل أي دفع.</p>
+      <div class="kicker">Luxury Sneakers</div>
+      <h2>أحذية فاخرة جديدة</h2>
+      <p>ثلاث قطع أيقونية أضفناها إلى قائمة يناير — متوفرة بسعر أقل من أسعار الإمارات والسعودية، والسعر يُعرف بالرسائل ويُؤكَّد كتابياً قبل أي دفع.</p>
       <div class="rule"></div>
     </div>
-    <div class="entry-grid" data-stagger>
+    <div class="lux-grid" data-stagger>
 
-      <article class="card entry-card">
-        <div class="ph"><img src="assets/entry-1906d.jpg" alt="New Balance 1906D Protection Pack رمادي رجالي"><span class="demand">الأكثر طلباً</span><span class="cnum" aria-hidden="true">08</span></div>
+      <article class="card lux-card">
+        <div class="ph"><img src="assets/sawyer.jpg" alt="Bottega Veneta Sawyer سليب-أون إنتريتشياتو أخضر داكن رجالي"><span class="demand">جديد</span><span class="cnum" aria-hidden="true">08</span></div>
         <div class="body">
-          <div class="tag">New Balance · Men's Shoes</div>
-          <h3>1906D Protection Pack — رمادي</h3>
-          <p class="story">الأكثر طلباً في دبي، وقوائمه نافدة في Ounass. نوفّر مقاسك من أوروبا قبل نفاد المخزون.</p>
-          <div class="proof">بطانة قماش موثقة، وفحص بالصور قبل الشحن.</div>
+          <div class="tag">Bottega Veneta · Men's Shoes</div>
+          <h3>Sawyer إنتريتشياتو — أخضر داكن</h3>
+          <p class="story">سليب-أون منسوج يدوياً بتقنية Intrecciato الأيقونية، بلا أربطة وبلا ضجيج — فخامة تُقرأ من النسيج نفسه.</p>
+          <div class="proof">جلد عجل بالكامل: الخارجي والبطانة مؤكدة كتابياً — بدون جلد خنزير.</div>
           <div class="price-block">
-            <div class="incl">سعر نهائي شامل الشحن والجمارك والضريبة</div>
-            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€259 <small>≈ 1,015 درهم</small></span></div>
-            <div class="price-row"><span class="where">السعودية</span><span class="amount">€279 <small>≈ 1,117 ريال</small></span></div>
+            <div class="diff-line">متوفر بسعر أقل من أسعار الإمارات والسعودية 🇦🇪🇸🇦</div>
+            <p class="ask-line">اكتب <b>«طلب»</b> لمعرفة السعر — نؤكد التوفر والسعر النهائي الشامل كتابياً قبل أي دفع.</p>
           </div>
           <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
         </div>
       </article>
 
-      <article class="card entry-card">
-        <div class="ph"><img src="assets/entry-samba.jpg" alt="Adidas Samba OG كريمي حريمي"><span class="demand">نافد في الخليج</span><span class="cnum" aria-hidden="true">09</span></div>
+      <article class="card lux-card">
+        <div class="ph"><img src="assets/replica-splatter.jpg" alt="Maison Margiela Replica Paint Splatter سنيكرز رجالي"><span class="demand">جديد</span><span class="cnum" aria-hidden="true">09</span></div>
         <div class="body">
-          <div class="tag">Adidas · Women's Shoes</div>
-          <h3>Samba OG — كريمي حريمي</h3>
-          <p class="story">نافد في نمشي بنفس الكود ID0478، ومتوفر بمقاسات مختارة في أوروبا.</p>
-          <div class="proof">خامات موثقة قبل العرض، وتأكيد المقاس بالسنتيمتر قبل الشراء.</div>
+          <div class="tag">Maison Margiela · Men's Shoes</div>
+          <h3>Replica Paint Splatter</h3>
+          <p class="story">إصدار الطلاء اليدوي من Replica الأيقوني — رذاذ ألوان يُرسم يدوياً، فلا يتشابه زوجان أبداً.</p>
+          <div class="proof">خارجي جلد عجل وبطانة قطن 100٪ مؤكدة كتابياً — بدون جلد خنزير.</div>
           <div class="price-block">
-            <div class="incl">سعر نهائي شامل الشحن والجمارك والضريبة</div>
-            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€199 <small>≈ 780 درهم</small></span></div>
-            <div class="price-row"><span class="where">السعودية</span><span class="amount">€219 <small>≈ 876 ريال</small></span></div>
+            <div class="diff-line">متوفر بسعر أقل من أسعار الإمارات والسعودية 🇦🇪🇸🇦</div>
+            <p class="ask-line">اكتب <b>«طلب»</b> لمعرفة السعر — نؤكد التوفر والسعر النهائي الشامل كتابياً قبل أي دفع.</p>
           </div>
           <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
         </div>
       </article>
 
-      <article class="card entry-card">
-        <div class="ph"><img src="assets/entry-gelnyc.jpg" alt="Asics Gel-NYC كريمي"><span class="demand">طلب قوي</span><span class="cnum" aria-hidden="true">10</span></div>
+      <article class="card lux-card">
+        <div class="ph"><img src="assets/replica-navy.jpg" alt="Maison Margiela Replica سنيكرز كحلي رجالي"><span class="demand">جديد</span><span class="cnum" aria-hidden="true">10</span></div>
         <div class="body">
-          <div class="tag">Asics · Gel-NYC</div>
-          <h3>Gel-NYC — كريمي</h3>
-          <p class="story">اللون الأصلي نافد في الخليج، والطلب عليه قوي في إعادة البيع.</p>
-          <div class="proof">بطانة قماش موثقة، ونفحص ملصق العلبة قبل تأكيد الطلب.</div>
+          <div class="tag">Maison Margiela · Men's Shoes</div>
+          <h3>Replica — كحلي بنعل العسل</h3>
+          <p class="story">اللون الكحلي من Replica: نابا وشامواه عجل بنعل عسلي، قطعة أساسية في أي خزانة راقية.</p>
+          <div class="proof">جلد وشامواه عجل وبطانة قطن 100٪ مؤكدة كتابياً — بدون جلد خنزير.</div>
           <div class="price-block">
-            <div class="incl">سعر نهائي شامل الشحن والجمارك والضريبة</div>
-            <div class="price-row"><span class="where">الإمارات</span><span class="amount">€269 <small>≈ 1,054 درهم</small></span></div>
-            <div class="price-row"><span class="where">السعودية</span><span class="amount">€289 <small>≈ 1,157 ريال</small></span></div>
+            <div class="diff-line">متوفر بسعر أقل من أسعار الإمارات والسعودية 🇦🇪🇸🇦</div>
+            <p class="ask-line">اكتب <b>«طلب»</b> لمعرفة السعر — نؤكد التوفر والسعر النهائي الشامل كتابياً قبل أي دفع.</p>
           </div>
           <a class="btn solid" href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">اطلب مقاسك</a>
         </div>
       </article>
 
     </div>
-    <p class="entry-note reveal">أسعار قطع البداية نهائية شاملة الشحن والجمارك والضريبة، وتُؤكَّد كتابياً بعد فحص مقاسك ومصدر الشراء. <b>الدفع الآمن عبر PayPal</b>، ولا شيء عند الاستلام.</p>
+    <p class="lux-note reveal">كل قطعة متوفرة بسعر أقل من أسعار الإمارات والسعودية، والسعر النهائي الشامل الشحن والجمارك والضريبة يُؤكَّد كتابياً بعد فحص مقاسك ومصدر الشراء. <b>الدفع الآمن عبر PayPal</b>، ولا شيء عند الاستلام.</p>
   </div>
 </section>
 
@@ -640,6 +627,7 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
       <div class="rule"></div>
     </div>
     <div class="faq" data-stagger>
+      <details><summary>لماذا لا تظهر الأسعار على الصفحة؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>لأن سعرنا النهائي يعتمد على مقاسك وتوفره في إيطاليا لحظة الطلب، فنؤكده لك كتابياً قبل أي دفع بدل رقم قديم قد لا ينطبق على مقاسك. كل قطعة عندنا متوفرة بسعر أقل من أسعار الإمارات والسعودية، وشامل الشحن والجمارك والضريبة. اكتب «طلب» مع القطعة والمقاس والبلد، وسنرسل لك السعر النهائي كتابياً.</p></div></details>
       <details><summary>كم يستغرق التوصيل؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>الشحن المؤمن يستغرق 3-5 أيام عمل، والإجمالي من تأكيد الطلب حتى بابك نحو 5-8 أيام (1-3 أيام للشراء والفحص، ثم الشحن). يصلك رقم التتبع فور الإرسال، ونؤكد المدة الدقيقة مع تأكيد طلبك.</p></div></details>
       <details><summary>كيف أدفع؟ وهل توجد فوائد؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>الدفع دفعة واحدة عبر PayPal بعد تأكيد طلبك كتابياً، وبلا أي فوائد أو تقسيط أو زيادات. دفعتك محمية ببرنامج حماية المشتري في PayPal: إن لم تصلك القطعة، أو وصلتك مختلفة عما اتفقنا عليه، يمكنك استرداد مبلغك عبر PayPal. وللطلبات الكبيرة نوفر خيار الدفع عبر Escrow.com، حيث يبقى المبلغ محجوزاً لدى وسيط مستقل ولا يُفرج عنه إلا بعد تأكيدك الاستلام. لا شيء يُدفع عند الاستلام.</p></div></details>
       <details><summary>هل السعر شامل الجمارك والضريبة؟<span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary><div class="ans"><p>نعم. سعرنا نهائي ويشمل القطعة والشحن المؤمن والجمارك والضريبة ورسم التوفير. نخلّص الجمارك نيابة عنك عند الوصول. للشحن إلى السعودية نحتاج رقم هوية المستلم لإتمام التخليص، ونطلبه عند تأكيد الطلب فقط.</p></div></details>
@@ -670,7 +658,7 @@ footer .fine{margin-top:30px;font-size:12.5px;color:#6E7462}
       <a href="https://www.instagram.com/khatwa.roma/" target="_blank" rel="noopener">@khatwa.roma</a>
       <a href="mailto:khatwaroma@gmail.com">khatwaroma@gmail.com</a>
     </div>
-    <p class="fine">أسعار نهائية شاملة الشحن والجمارك · تُؤكَّد كتابياً قبل أي دفع</p>
+    <p class="fine">أسعار أقل من أسعار الإمارات والسعودية · السعر النهائي الشامل يُؤكَّد كتابياً قبل أي دفع</p>
   </div>
 </footer>
 
